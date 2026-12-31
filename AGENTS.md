@@ -416,7 +416,7 @@ svc.mytarget:
   build:
     context: ../../Svc.MyTarget/Svc.MyTarget
     dockerfile_inline: |
-      FROM mcr.microsoft.com/dotnet/aspnet:10.0
+      FROM mcr.microsoft.com/dotnet/aspnet:11.0
       WORKDIR /app
       COPY ./bin/publish/. .
       ENTRYPOINT ["dotnet", "Svc.MyTarget.dll"]
