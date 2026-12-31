@@ -54,7 +54,7 @@ internal class ReplaceEntityResponseTypeFilter : IOperationFilter
                 throw new NullReferenceException(nameof(response.Content));
             }
 
-            foreach (var content in response.Content.Values)
+            foreach (var content in response.Content.Values.OfType<OpenApiMediaType>())
             {
                 if (content.Schema == null)
                 {

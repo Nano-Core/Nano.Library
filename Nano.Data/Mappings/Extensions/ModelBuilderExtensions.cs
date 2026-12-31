@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata;
 using Nano.Common.Extensions;
 using Nano.Data.Abstractions.Models.Abstractions;
 using System;
@@ -149,7 +150,7 @@ internal static class ModelBuilderExtensions
             .GetIndexes()
             .Where(x =>
                 x.IsUnique &&
-                x.Properties.All(y => y.Name != nameof(BaseEntity.IsDeleted) && !y.IsKey()))
+                x.Properties.All(y => y.Name != nameof(BaseEntity.IsDeleted) && !(y is IReadOnlyProperty property && property.IsKey())))
             .ToArray();
 
         foreach (var index in indices)

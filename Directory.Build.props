@@ -1,7 +1,7 @@
 <Project>
 
 	<PropertyGroup>
-	    <TargetFramework>net10.0</TargetFramework>
+	    <TargetFramework>net11.0</TargetFramework>
 		<NoWarn>NU5104</NoWarn>
 		<Version>10.0.0.0</Version>
 	    <AssemblyVersion>10.0.0.0</AssemblyVersion>
@@ -24,9 +24,7 @@
 	    <Summary>Reusable libraries for building .NET microservice applications</Summary>
 	    <Description>This package is part of the Nano Library, a set of reusable .NET libraries for building microservice applications. Nano addresses common non-business concerns such as logging, persistence, messaging, validation, and documentation, while remaining fully configurable and extensible, so applications can stay focused on business logic. See https://github.com/Nano-Core/Nano.Library for details.</Description>
 	    <PackageReleaseNotes>
-			- Publish entity events after commit, merge per entity, and make the handler order-tolerant.
-			- Added retries and versioning for entity events.
-			- Fixed wrong InternalsVisibleTo reference to test project.
+			- Updated to .NET 11
 		</PackageReleaseNotes>
 		<RepositoryType>git</RepositoryType>
 	    <RepositoryBranch>master</RepositoryBranch>

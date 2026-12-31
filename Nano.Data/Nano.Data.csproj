@@ -3,14 +3,14 @@
 	<ItemGroup>
 		<PackageReference Include="Azure.Identity" Version="1.21.0" />
 		<PackageReference Include="EntityFrameworkCore.Triggers" Version="1.2.3" />
-		<PackageReference Include="Microsoft.AspNetCore.DataProtection.EntityFrameworkCore" Version="10.0.14" />
-		<PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.14" />
-		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.14">
+		<PackageReference Include="Microsoft.AspNetCore.DataProtection.EntityFrameworkCore" Version="11.0.1" />
+		<PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="11.0.1" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1">
 		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="Microsoft.EntityFrameworkCore.Proxies" Version="10.0.14" />
-		<PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.14" />
-		<PackageReference Include="Z.EntityFramework.Plus.EFCore" Version="10.105.9" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Proxies" Version="11.0.1" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.1" />
+		<PackageReference Include="Z.EntityFramework.Plus.EFCore" Version="11.106.0.1" />
 	</ItemGroup>
 
 	<ItemGroup>
