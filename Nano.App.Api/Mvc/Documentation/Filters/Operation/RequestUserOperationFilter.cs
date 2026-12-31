@@ -48,7 +48,7 @@ internal class RequestUserOperationFilter : IOperationFilter
             return;
         }
 
-        foreach (var media in operation.RequestBody.Content.Values)
+        foreach (var media in operation.RequestBody.Content.Values.OfType<OpenApiMediaType>())
         {
             if (media.Schema != null)
             {

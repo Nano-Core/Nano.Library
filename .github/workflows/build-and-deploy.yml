@@ -8,7 +8,7 @@ on:
       - master 
 env:
   APP_NAME: Nano.Library
-  VERSION: 10.0.28
+  VERSION: 11.0.0
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
@@ -95,6 +95,7 @@ jobs:
         if: github.ref == 'refs/heads/master' 
         uses: ncipollo/release-action@v1
         with:
+          immutableCreate: true
           tag: v${{ env.VERSION }}.${{ github.run_number }}
           name: "Release ${{ env.VERSION }}"
           body: |
