@@ -145,7 +145,7 @@ Add the following environment variables to the `build-and-deploy.yml`.
 
 ```yaml
 env:
-  DOTNET_EF_TOOLS_VERSION: "10.0"
+  DOTNET_EF_TOOLS_VERSION: "11.0"
   AZURE_GROUP_DATABASE : ${{ vars.AZURE_RESOURCE_GROUP_DATABASE }}
   SQL_AUTH_TYPE: Azure
   SQL_NAME: nanoDb

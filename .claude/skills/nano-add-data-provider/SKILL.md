@@ -283,7 +283,7 @@ Provisioning that server is out of this skill's scope.
    SQL_AUTH_TYPE: Azure
    SQL_NAME: <step 6's derived database name - same value as the local ConnectionString>
    AZURE_GROUP_DATABASE: ${{ vars.AZURE_RESOURCE_GROUP_DATABASE }}
-   DOTNET_EF_TOOLS_VERSION: "10.0"
+   DOTNET_EF_TOOLS_VERSION: "11.0"
    ```
    ⚠ Add only the one migration step matching the chosen provider, unconditionally — no `SQL_TYPE`
    variable or `if:` guard needed. Don't add the other two providers' steps as dormant
