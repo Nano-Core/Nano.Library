@@ -8,7 +8,7 @@ on:
       - master 
 env:
   APP_NAME: Nano.Library
-  VERSION: 11.0.0
+  VERSION: 11.0.1
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
