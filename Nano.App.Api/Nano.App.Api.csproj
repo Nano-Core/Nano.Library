@@ -14,7 +14,7 @@
 		<PackageReference Include="Swashbuckle.AspNetCore" Version="11.0.1" />
 		<PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="11.0.1" />
 		<PackageReference Include="Swashbuckle.AspNetCore.Newtonsoft" Version="11.0.1" />
-		<PackageReference Include="Vivet.AspNetCore.RequestVirusScan" Version="11.0.0" />
+		<PackageReference Include="Vivet.AspNetCore.RequestVirusScan" Version="11.0.1" />
 
 	</ItemGroup>
 
